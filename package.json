@@ -1,0 +1,26 @@
+{
+  "name": "gestione-prenotazione-2info-26-27",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adam23BEN/gestione-prenotazione-2info-26-27.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Adam23BEN/gestione-prenotazione-2info-26-27/issues"
+  },
+  "homepage": "https://github.com/Adam23BEN/gestione-prenotazione-2info-26-27#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
